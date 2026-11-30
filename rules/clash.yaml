@@ -1,6 +1,6 @@
 # AI网站代理规则 - Clash格式
-# 更新时间: 2026-11-29 00:58:18
-# 规则总数: 586
+# 更新时间: 2026-11-30 01:42:38
+# 规则总数: 587
 # 使用方法: 将以下规则添加到Clash配置文件的rules部分
 
 payload:
@@ -219,7 +219,7 @@ payload:
   - DOMAIN-SUFFIX,cursorapi.com
   - DOMAIN-SUFFIX,dall-e.com
   - DOMAIN-SUFFIX,datawhale.cc
-  - DOMAIN-SUFFIX,debug-20261129-005809.openai.com
+  - DOMAIN-SUFFIX,debug-20261130-014229.openai.com
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,deepseek.com
@@ -517,6 +517,7 @@ payload:
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,virtualearth.net
   - DOMAIN-SUFFIX,vllm.ai
+  - DOMAIN-SUFFIX,voicestudio.sh
   - DOMAIN-SUFFIX,waa-pa.clients6.google.com
   - DOMAIN-SUFFIX,watchanimeattheoffice.com
   - DOMAIN-SUFFIX,windows.net
