@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T20:21:32.700661",
+  "updated_at": "2026-12-05T02:09:25.565290",
   "total_projects": 100,
   "total_domains": 226,
   "domains": [
@@ -40,7 +40,6 @@
     "chatgpt.com",
     "chatgpt.livekit.cloud",
     "civitai.com",
-    "claude-mem.ai",
     "claude.ai",
     "claudeusercontent.com",
     "client-api.arkoselabs.com",
@@ -72,7 +71,7 @@
     "cursorapi.com",
     "dall-e.com",
     "datawhale.cc",
-    "debug-20261203-202127.openai.com",
+    "debug-20261205-020921.openai.com",
     "descript.com",
     "developerprofiles.google.com",
     "diffusionbee.com",
@@ -106,6 +105,7 @@
     "huggingface.co",
     "humb.apple.com",
     "identrust.com",
+    "impeccable.style",
     "in.appcenter.ms",
     "intercom.io",
     "intercomcdn.com",
@@ -249,8 +249,8 @@
     {
       "name": "rea",
       "full_name": "morluto/rea",
-      "description": "Reverse engineer anything with agents, from app behavior down to native binaries.",
-      "stars": 488398,
+      "description": "Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.",
+      "stars": 489638,
       "homepage": "https://rea.tools",
       "url": "https://github.com/morluto/rea"
     },
@@ -258,7 +258,7 @@
       "name": "openclaw",
       "full_name": "openclaw/openclaw",
       "description": "The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 ",
-      "stars": 395623,
+      "stars": 395649,
       "homepage": "https://openclaw.ai",
       "url": "https://github.com/openclaw/openclaw"
     },
@@ -266,7 +266,7 @@
       "name": "superpowers",
       "full_name": "obra/superpowers",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 332170,
+      "stars": 332862,
       "homepage": "",
       "url": "https://github.com/obra/superpowers"
     },
@@ -274,7 +274,7 @@
       "name": "ECC",
       "full_name": "affaan-m/ECC",
       "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
-      "stars": 315824,
+      "stars": 316617,
       "homepage": "https://ecc.tools",
       "url": "https://github.com/affaan-m/ECC"
     },
@@ -282,7 +282,7 @@
       "name": "hermes-agent",
       "full_name": "NousResearch/hermes-agent",
       "description": "The agent that grows with you",
-      "stars": 268050,
+      "stars": 268380,
       "homepage": "https://hermes-agent.nousresearch.com",
       "url": "https://github.com/NousResearch/hermes-agent"
     },
@@ -290,7 +290,7 @@
       "name": "andrej-karpathy-skills",
       "full_name": "multica-ai/andrej-karpathy-skills",
       "description": "A single CLAUDE.md file to improve Claude Code behavior, derived from Andrej Karpathy's observations on LLM coding pitfalls.",
-      "stars": 238276,
+      "stars": 238559,
       "homepage": "",
       "url": "https://github.com/multica-ai/andrej-karpathy-skills"
     },
@@ -298,7 +298,7 @@
       "name": "firecrawl",
       "full_name": "firecrawl/firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 216148,
+      "stars": 216889,
       "homepage": "https://firecrawl.dev",
       "url": "https://github.com/firecrawl/firecrawl"
     },
@@ -306,7 +306,7 @@
       "name": "n8n",
       "full_name": "n8n-io/n8n",
       "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
-      "stars": 213026,
+      "stars": 213119,
       "homepage": "https://n8n.io",
       "url": "https://github.com/n8n-io/n8n"
     },
@@ -314,7 +314,7 @@
       "name": "ponytail",
       "full_name": "DietrichGebert/ponytail",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 204230,
+      "stars": 204899,
       "homepage": "https://ponytail.dev",
       "url": "https://github.com/DietrichGebert/ponytail"
     },
@@ -322,7 +322,7 @@
       "name": "tensorflow",
       "full_name": "tensorflow/tensorflow",
       "description": "An Open Source Machine Learning Framework for Everyone",
-      "stars": 201653,
+      "stars": 201369,
       "homepage": "https://tensorflow.org",
       "url": "https://github.com/tensorflow/tensorflow"
     },
@@ -330,7 +330,7 @@
       "name": "ollama",
       "full_name": "ollama/ollama",
       "description": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-      "stars": 189007,
+      "stars": 189135,
       "homepage": "https://ollama.com",
       "url": "https://github.com/ollama/ollama"
     },
@@ -338,7 +338,7 @@
       "name": "AutoGPT",
       "full_name": "Significant-Gravitas/AutoGPT",
       "description": "AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.",
-      "stars": 188271,
+      "stars": 188278,
       "homepage": "https://agpt.co",
       "url": "https://github.com/Significant-Gravitas/AutoGPT"
     },
@@ -346,7 +346,7 @@
       "name": "prompts.chat",
       "full_name": "f/prompts.chat",
       "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 179193,
+      "stars": 179277,
       "homepage": "https://prompts.chat",
       "url": "https://github.com/f/prompts.chat"
     },
@@ -354,7 +354,7 @@
       "name": "agency-agents",
       "full_name": "msitarzewski/agency-agents",
       "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.",
-      "stars": 172952,
+      "stars": 173141,
       "homepage": "",
       "url": "https://github.com/msitarzewski/agency-agents"
     },
@@ -362,7 +362,7 @@
       "name": "transformers",
       "full_name": "huggingface/transformers",
       "description": "🤗 Transformers: the model-definition framework for state-of-the-art machine learning models in text, vision, audio, and multimodal models, for both inference and training. ",
-      "stars": 169583,
+      "stars": 169626,
       "homepage": "https://huggingface.co/transformers",
       "url": "https://github.com/huggingface/transformers"
     },
@@ -370,7 +370,7 @@
       "name": "stable-diffusion-webui",
       "full_name": "AUTOMATIC1111/stable-diffusion-webui",
       "description": "Stable Diffusion web UI",
-      "stars": 165423,
+      "stars": 165404,
       "homepage": "",
       "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
     },
@@ -378,7 +378,7 @@
       "name": "dify",
       "full_name": "langgenius/dify",
       "description": "Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.",
-      "stars": 162374,
+      "stars": 162430,
       "homepage": "https://dify.ai",
       "url": "https://github.com/langgenius/dify"
     },
@@ -386,7 +386,7 @@
       "name": "open-webui",
       "full_name": "open-webui/open-webui",
       "description": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-      "stars": 160152,
+      "stars": 160249,
       "homepage": "https://openwebui.com",
       "url": "https://github.com/open-webui/open-webui"
     },
@@ -394,7 +394,7 @@
       "name": "JavaGuide",
       "full_name": "Snailclimb/JavaGuide",
       "description": "Java 面试 & 后端通用面试指南，覆盖计算机基础、数据库、分布式、高并发、系统设计与 AI 应用开发",
-      "stars": 159778,
+      "stars": 159783,
       "homepage": "https://javaguide.cn",
       "url": "https://github.com/Snailclimb/JavaGuide"
     },
@@ -402,31 +402,31 @@
       "name": "ui-ux-pro-max-skill",
       "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 158139,
+      "stars": 158792,
       "homepage": "https://www.uupm.cc/",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
-    },
-    {
-      "name": "langflow",
-      "full_name": "langflow-ai/langflow",
-      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
-      "stars": 157086,
-      "homepage": "http://www.langflow.org",
-      "url": "https://github.com/langflow-ai/langflow"
     },
     {
       "name": "graphify",
       "full_name": "Graphify-Labs/graphify",
       "description": "Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.",
-      "stars": 156649,
+      "stars": 157124,
       "homepage": "graphify.com",
       "url": "https://github.com/Graphify-Labs/graphify"
+    },
+    {
+      "name": "langflow",
+      "full_name": "langflow-ai/langflow",
+      "description": "Langflow is a powerful tool for building and deploying AI-powered agents and workflows.",
+      "stars": 157101,
+      "homepage": "http://www.langflow.org",
+      "url": "https://github.com/langflow-ai/langflow"
     },
     {
       "name": "spec-kit",
       "full_name": "github/spec-kit",
       "description": "💫 Toolkit to help you get started with SDD or any other process!",
-      "stars": 153671,
+      "stars": 153823,
       "homepage": "https://github.github.com/spec-kit/",
       "url": "https://github.com/github/spec-kit"
     },
@@ -434,7 +434,7 @@
       "name": "langchain",
       "full_name": "langchain-ai/langchain",
       "description": "The agent engineering platform.",
-      "stars": 150353,
+      "stars": 150390,
       "homepage": "https://docs.langchain.com/langchain/",
       "url": "https://github.com/langchain-ai/langchain"
     },
@@ -442,7 +442,7 @@
       "name": "ComfyUI",
       "full_name": "Comfy-Org/ComfyUI",
       "description": "The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.",
-      "stars": 149806,
+      "stars": 149966,
       "homepage": "https://www.comfy.org/",
       "url": "https://github.com/Comfy-Org/ComfyUI"
     },
@@ -450,7 +450,7 @@
       "name": "MoneyPrinterTurbo",
       "full_name": "harry0703/MoneyPrinterTurbo",
       "description": "利用 AI 大模型和自动化工作流，根据主题或关键词一键生成高清短视频。Generate HD short videos from a topic or keyword with an automated AI workflow.",
-      "stars": 147437,
+      "stars": 147574,
       "homepage": "",
       "url": "https://github.com/harry0703/MoneyPrinterTurbo"
     },
@@ -458,7 +458,7 @@
       "name": "awesome-llm-apps",
       "full_name": "Shubhamsaboo/awesome-llm-apps",
       "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
-      "stars": 146761,
+      "stars": 146890,
       "homepage": "https://www.theunwindai.com",
       "url": "https://github.com/Shubhamsaboo/awesome-llm-apps"
     },
@@ -466,7 +466,7 @@
       "name": "system-prompts-and-models-of-ai-tools",
       "full_name": "x1xhlol/system-prompts-and-models-of-ai-tools",
       "description": "FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models",
-      "stars": 145007,
+      "stars": 145024,
       "homepage": "",
       "url": "https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools"
     },
@@ -474,7 +474,7 @@
       "name": "llama.cpp",
       "full_name": "ggml-org/llama.cpp",
       "description": "LLM inference in C/C++",
-      "stars": 137147,
+      "stars": 137310,
       "homepage": "https://llama.app",
       "url": "https://github.com/ggml-org/llama.cpp"
     },
@@ -482,7 +482,7 @@
       "name": "ui",
       "full_name": "shadcn-ui/ui",
       "description": "Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.",
-      "stars": 129894,
+      "stars": 129981,
       "homepage": "https://ui.shadcn.com",
       "url": "https://github.com/shadcn-ui/ui"
     },
@@ -490,7 +490,7 @@
       "name": "pi",
       "full_name": "earendil-works/pi",
       "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 125465,
+      "stars": 125634,
       "homepage": "",
       "url": "https://github.com/earendil-works/pi"
     },
@@ -498,39 +498,47 @@
       "name": "taste-skill",
       "full_name": "Leonxlnx/taste-skill",
       "description": "Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages",
-      "stars": 125142,
+      "stars": 125632,
       "homepage": "https://tasteskill.dev",
       "url": "https://github.com/Leonxlnx/taste-skill"
-    },
-    {
-      "name": "generative-ai-for-beginners",
-      "full_name": "microsoft/generative-ai-for-beginners",
-      "description": "21 Lessons, Get Started Building with Generative AI ",
-      "stars": 124786,
-      "homepage": "",
-      "url": "https://github.com/microsoft/generative-ai-for-beginners"
-    },
-    {
-      "name": "caveman",
-      "full_name": "JuliusBrussee/caveman",
-      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
-      "stars": 124681,
-      "homepage": "https://docs.caveman.so/caveman",
-      "url": "https://github.com/JuliusBrussee/caveman"
     },
     {
       "name": "TradingAgents",
       "full_name": "TauricResearch/TradingAgents",
       "description": "TradingAgents: Towards Agentic Finance Research",
-      "stars": 124594,
+      "stars": 125145,
       "homepage": "https://tauric.ai",
       "url": "https://github.com/TauricResearch/TradingAgents"
+    },
+    {
+      "name": "caveman",
+      "full_name": "JuliusBrussee/caveman",
+      "description": "why use many token when few token do trick. Skill + local proxy for coding agents: shorter answers, smaller tool output, every original recoverable.",
+      "stars": 124918,
+      "homepage": "https://docs.caveman.so/caveman",
+      "url": "https://github.com/JuliusBrussee/caveman"
+    },
+    {
+      "name": "generative-ai-for-beginners",
+      "full_name": "microsoft/generative-ai-for-beginners",
+      "description": "21 Lessons, Get Started Building with Generative AI ",
+      "stars": 124869,
+      "homepage": "",
+      "url": "https://github.com/microsoft/generative-ai-for-beginners"
+    },
+    {
+      "name": "VoiceStudio",
+      "full_name": "debpalash/VoiceStudio",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 122935,
+      "homepage": "https://voicestudio.sh",
+      "url": "https://github.com/debpalash/VoiceStudio"
     },
     {
       "name": "browser-use",
       "full_name": "browser-use/browser-use",
       "description": "Browser Use: open source browser agent infrastructure",
-      "stars": 122690,
+      "stars": 122761,
       "homepage": "https://browser-use.com",
       "url": "https://github.com/browser-use/browser-use"
     },
@@ -538,31 +546,23 @@
       "name": "agent-skills",
       "full_name": "addyosmani/agent-skills",
       "description": "Production-grade engineering skills for AI coding agents.",
-      "stars": 122404,
+      "stars": 122672,
       "homepage": "https://skills.addy.ie",
       "url": "https://github.com/addyosmani/agent-skills"
     },
     {
-      "name": "VoiceStudio",
-      "full_name": "debpalash/VoiceStudio",
-      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
-      "stars": 122224,
-      "homepage": "https://voicestudio.sh",
-      "url": "https://github.com/debpalash/VoiceStudio"
-    },
-    {
-      "name": "claude-mem",
-      "full_name": "thedotmack/claude-mem",
-      "description": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Hermes, Copilot, OpenCode + More",
-      "stars": 121568,
-      "homepage": "https://claude-mem.ai",
-      "url": "https://github.com/thedotmack/claude-mem"
+      "name": "impeccable",
+      "full_name": "pbakaus/impeccable",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": 122077,
+      "homepage": "https://impeccable.style",
+      "url": "https://github.com/pbakaus/impeccable"
     },
     {
       "name": "paperclip",
       "full_name": "paperclipai/paperclip",
       "description": "The open-source app everyone uses to manage agents at work",
-      "stars": 119206,
+      "stars": 119528,
       "homepage": "https://paperclip.ing",
       "url": "https://github.com/paperclipai/paperclip"
     },
@@ -570,7 +570,7 @@
       "name": "LLMs-from-scratch",
       "full_name": "rasbt/LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
-      "stars": 109508,
+      "stars": 109562,
       "homepage": "https://amzn.to/4fqvn0D",
       "url": "https://github.com/rasbt/LLMs-from-scratch"
     },
@@ -578,7 +578,7 @@
       "name": "pytorch",
       "full_name": "pytorch/pytorch",
       "description": "Tensors and Dynamic neural networks in Python with strong GPU acceleration",
-      "stars": 105934,
+      "stars": 105965,
       "homepage": "https://pytorch.org",
       "url": "https://github.com/pytorch/pytorch"
     },
@@ -586,7 +586,7 @@
       "name": "archify",
       "full_name": "tt-a1i/archify",
       "description": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
-      "stars": 102909,
+      "stars": 103385,
       "homepage": "https://archify.si",
       "url": "https://github.com/tt-a1i/archify"
     },
@@ -594,7 +594,7 @@
       "name": "vllm",
       "full_name": "vllm-project/vllm",
       "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
-      "stars": 98133,
+      "stars": 98222,
       "homepage": "https://vllm.ai",
       "url": "https://github.com/vllm-project/vllm"
     },
@@ -602,31 +602,39 @@
       "name": "OpenHands",
       "full_name": "OpenHands/OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
-      "stars": 94824,
+      "stars": 94899,
       "homepage": "https://openhands.dev",
       "url": "https://github.com/OpenHands/OpenHands"
-    },
-    {
-      "name": "PaddleOCR",
-      "full_name": "PaddlePaddle/PaddleOCR",
-      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
-      "stars": 93709,
-      "homepage": "https://www.paddleocr.com",
-      "url": "https://github.com/PaddlePaddle/PaddleOCR"
     },
     {
       "name": "dsh-our-free-model",
       "full_name": "Ebony-Vinyl/dsh-our-free-model",
       "description": "在 dsh 里装上这个插件即可，无需登录、注册或填 API Key，就能使用包括 DeepSeek V4.1 Flash、Kimi K3 在内的前沿模型——完全免费，不限量。 All you do is install this plugin in dsh: no login, no sign-up, no API key — the frontier models are just there, DeepSeek V4.1 Flash and Kimi K3 among them. Completely free, with no usage cap.",
-      "stars": 93603,
+      "stars": 94239,
       "homepage": null,
       "url": "https://github.com/Ebony-Vinyl/dsh-our-free-model"
+    },
+    {
+      "name": "PaddleOCR",
+      "full_name": "PaddlePaddle/PaddleOCR",
+      "description": "Turn any PDF or image document into structured data for your AI. A powerful, lightweight OCR toolkit that bridges the gap between images/PDFs and LLMs. Supports 100+ languages.",
+      "stars": 93799,
+      "homepage": "https://www.paddleocr.com",
+      "url": "https://github.com/PaddlePaddle/PaddleOCR"
+    },
+    {
+      "name": "t3code",
+      "full_name": "pingdotgg/t3code",
+      "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+      "stars": 89520,
+      "homepage": "https://t3.codes",
+      "url": "https://github.com/pingdotgg/t3code"
     },
     {
       "name": "rtk",
       "full_name": "rtk-ai/rtk",
       "description": "CLI proxy that reduces LLM token consumption by 60-90% on common dev commands. Single Rust binary, zero dependencies",
-      "stars": 88688,
+      "stars": 88821,
       "homepage": "https://www.rtk-ai.app",
       "url": "https://github.com/rtk-ai/rtk"
     },
@@ -634,17 +642,9 @@
       "name": "hello-agents",
       "full_name": "datawhalechina/hello-agents",
       "description": "📚 《从零开始构建智能体》——从零开始的智能体原理与实践教程",
-      "stars": 88636,
+      "stars": 88728,
       "homepage": "https://hello-agents.datawhale.cc",
       "url": "https://github.com/datawhalechina/hello-agents"
-    },
-    {
-      "name": "crawl4ai",
-      "full_name": "unclecode/crawl4ai",
-      "description": "Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Fully open source: this repo is the Apache-2.0 crawler that powers it, and you can self-host it.",
-      "stars": 88449,
-      "homepage": "https://crawl4ai.com/signin/?ref=github-about",
-      "url": "https://github.com/unclecode/crawl4ai"
     }
   ]
 }
