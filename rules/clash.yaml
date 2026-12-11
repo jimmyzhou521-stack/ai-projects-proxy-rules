@@ -1,6 +1,6 @@
 # AI网站代理规则 - Clash格式
-# 更新时间: 2026-12-10 08:39:28
-# 规则总数: 528
+# 更新时间: 2026-12-11 09:55:38
+# 规则总数: 592
 # 使用方法: 将以下规则添加到Clash配置文件的rules部分
 
 payload:
@@ -76,6 +76,8 @@ payload:
   - DOMAIN-SUFFIX,a.nel.cloudflare.com
   - DOMAIN-SUFFIX,ab.chatgpt.com
   - DOMAIN-SUFFIX,accounts.google.com
+  - DOMAIN-SUFFIX,addy.ie
+  - DOMAIN-SUFFIX,agpt.co
   - DOMAIN-SUFFIX,ai.com
   - DOMAIN-SUFFIX,ai.google
   - DOMAIN-SUFFIX,ai.google.dev
@@ -83,6 +85,7 @@ payload:
   - DOMAIN-SUFFIX,ai21.com
   - DOMAIN-SUFFIX,aicode.googleapis.com
   - DOMAIN-SUFFIX,aida.googleapis.com
+  - DOMAIN-SUFFIX,aider.chat
   - DOMAIN-SUFFIX,airhorn.solutions
   - DOMAIN-SUFFIX,airhornbot.com
   - DOMAIN-SUFFIX,aisandbox-pa.googleapis.com
@@ -102,6 +105,7 @@ payload:
   - DOMAIN-SUFFIX,alt6-mtalk.google.com
   - DOMAIN-SUFFIX,alt7-mtalk.google.com
   - DOMAIN-SUFFIX,alt8-mtalk.google.com
+  - DOMAIN-SUFFIX,amzn.to
   - DOMAIN-SUFFIX,android.googleapis.com
   - DOMAIN-SUFFIX,ant.dev
   - DOMAIN-SUFFIX,anthropic.com
@@ -118,8 +122,10 @@ payload:
   - DOMAIN-SUFFIX,app-measurement.com
   - DOMAIN-SUFFIX,app-measurement.net
   - DOMAIN-SUFFIX,applicationinsights.azure.com
+  - DOMAIN-SUFFIX,archify.si
   - DOMAIN-SUFFIX,arxiv.org
   - DOMAIN-SUFFIX,assets.msn.com
+  - DOMAIN-SUFFIX,astrbot.app
   - DOMAIN-SUFFIX,auth0.com
   - DOMAIN-SUFFIX,auth0.openai.com
   - DOMAIN-SUFFIX,azureedge.net
@@ -136,9 +142,11 @@ payload:
   - DOMAIN-SUFFIX,bingstatic.com
   - DOMAIN-SUFFIX,bngpiglbalmenaabohcooocpnljgfemj
   - DOMAIN-SUFFIX,browser-intake-datadoghq.com
+  - DOMAIN-SUFFIX,browser-use.com
   - DOMAIN-SUFFIX,c.gle
   - DOMAIN-SUFFIX,cache.pack.google.com
   - DOMAIN-SUFFIX,canva.com
+  - DOMAIN-SUFFIX,caveman.so
   - DOMAIN-SUFFIX,cbsnews.com
   - DOMAIN-SUFFIX,cdn.designerapp.osi.office.net
   - DOMAIN-SUFFIX,cdn.office.net
@@ -154,6 +162,7 @@ payload:
   - DOMAIN-SUFFIX,character.ai
   - DOMAIN-SUFFIX,chat.com
   - DOMAIN-SUFFIX,chat.openai.com.cdn.cloudflare.net
+  - DOMAIN-SUFFIX,chatanywhere.tech
   - DOMAIN-SUFFIX,chatbotclaude.com
   - DOMAIN-SUFFIX,chatgpt.com
   - DOMAIN-SUFFIX,chatgpt.livekit.cloud
@@ -194,12 +203,14 @@ payload:
   - DOMAIN-SUFFIX,cohere.com
   - DOMAIN-SUFFIX,colab.google
   - DOMAIN-SUFFIX,colab.research.google.com
+  - DOMAIN-SUFFIX,comfy.org
   - DOMAIN-SUFFIX,console.anthropic.com
   - DOMAIN-SUFFIX,content.googleapis.com
   - DOMAIN-SUFFIX,copilot.microsoft.com
   - DOMAIN-SUFFIX,copy.ai
   - DOMAIN-SUFFIX,coze.com
   - DOMAIN-SUFFIX,craiyon.com
+  - DOMAIN-SUFFIX,crawl4ai.com
   - DOMAIN-SUFFIX,crixet.com
   - DOMAIN-SUFFIX,crl.pki.goog
   - DOMAIN-SUFFIX,ct.sendgrid.net
@@ -208,7 +219,8 @@ payload:
   - DOMAIN-SUFFIX,cursor.sh
   - DOMAIN-SUFFIX,cursorapi.com
   - DOMAIN-SUFFIX,dall-e.com
-  - DOMAIN-SUFFIX,debug-20261210-083926.openai.com
+  - DOMAIN-SUFFIX,datawhale.cc
+  - DOMAIN-SUFFIX,debug-20261211-095530.openai.com
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,deepseek.com
@@ -217,6 +229,7 @@ payload:
   - DOMAIN-SUFFIX,designerapp.officeapps.live.com
   - DOMAIN-SUFFIX,developerprofiles.google.com
   - DOMAIN-SUFFIX,dict.bing.com.cn
+  - DOMAIN-SUFFIX,diffusionbee.com
   - DOMAIN-SUFFIX,dify.ai
   - DOMAIN-SUFFIX,dis.gd
   - DOMAIN-SUFFIX,discord-activities.com
@@ -244,6 +257,7 @@ payload:
   - DOMAIN-SUFFIX,dl.l.google.com
   - DOMAIN-SUFFIX,earth-pa.clients6.google.com
   - DOMAIN-SUFFIX,earth.google.com
+  - DOMAIN-SUFFIX,ecc.tools
   - DOMAIN-SUFFIX,edge.microsoft.com
   - DOMAIN-SUFFIX,edgeservices.bing.com
   - DOMAIN-SUFFIX,elevenlabs.io
@@ -252,9 +266,11 @@ payload:
   - DOMAIN-SUFFIX,facebook.net
   - DOMAIN-SUFFIX,featureassets.org
   - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN-SUFFIX,firecrawl.dev
   - DOMAIN-SUFFIX,firefly.adobe.com
   - DOMAIN-SUFFIX,flow.google
   - DOMAIN-SUFFIX,flow.google.com
+  - DOMAIN-SUFFIX,flowiseai.com
   - DOMAIN-SUFFIX,fp-us-tmobile.rcs.telephony.goog
   - DOMAIN-SUFFIX,g.co
   - DOMAIN-SUFFIX,gamma.app
@@ -272,11 +288,13 @@ payload:
   - DOMAIN-SUFFIX,github.gallery.vsassets.io
   - DOMAIN-SUFFIX,github.gallerycdn.vsassets.io
   - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,goenhance.ai
   - DOMAIN-SUFFIX,goo.gl
   - DOMAIN-SUFFIX,googleapis.cn
   - DOMAIN-SUFFIX,googleapis.com
   - DOMAIN-SUFFIX,googletagmanager.com
   - DOMAIN-SUFFIX,googletagservices.com
+  - DOMAIN-SUFFIX,graphify.com
   - DOMAIN-SUFFIX,grazie.ai
   - DOMAIN-SUFFIX,grazie.aws.intellij.net
   - DOMAIN-SUFFIX,grok.com
@@ -292,6 +310,7 @@ payload:
   - DOMAIN-SUFFIX,gvt2.com
   - DOMAIN-SUFFIX,gvt3.com
   - DOMAIN-SUFFIX,hcompany.ai
+  - DOMAIN-SUFFIX,hermesagent.com
   - DOMAIN-SUFFIX,hexun.com
   - DOMAIN-SUFFIX,hf.co
   - DOMAIN-SUFFIX,hf.space
@@ -300,10 +319,16 @@ payload:
   - DOMAIN-SUFFIX,huggingface.co
   - DOMAIN-SUFFIX,humb.apple.com
   - DOMAIN-SUFFIX,identrust.com
+  - DOMAIN-SUFFIX,impeccable.style
   - DOMAIN-SUFFIX,in.appcenter.ms
   - DOMAIN-SUFFIX,intercom.io
   - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,interstice.cloud
+  - DOMAIN-SUFFIX,invoke.ai
+  - DOMAIN-SUFFIX,iopaint.com
+  - DOMAIN-SUFFIX,jan.ai
   - DOMAIN-SUFFIX,jasper.ai
+  - DOMAIN-SUFFIX,javaguide.cn
   - DOMAIN-SUFFIX,jetbrains.ai
   - DOMAIN-SUFFIX,jules.google
   - DOMAIN-SUFFIX,jules.google.com
@@ -325,16 +350,23 @@ payload:
   - DOMAIN-SUFFIX,labs.google
   - DOMAIN-SUFFIX,labs.google.com
   - DOMAIN-SUFFIX,labstailwind.pa.googleapis.com
+  - DOMAIN-SUFFIX,langchain.com
+  - DOMAIN-SUFFIX,langflow.org
   - DOMAIN-SUFFIX,latest-swx.cdn.skype.com
   - DOMAIN-SUFFIX,launchdarkly.com
   - DOMAIN-SUFFIX,leonardo.ai
   - DOMAIN-SUFFIX,live.com
   - DOMAIN-SUFFIX,livekit.cloud
   - DOMAIN-SUFFIX,livekit.io
+  - DOMAIN-SUFFIX,llama.app
   - DOMAIN-SUFFIX,lmsudio.ai
   - DOMAIN-SUFFIX,lmsys.org
+  - DOMAIN-SUFFIX,localai.io
+  - DOMAIN-SUFFIX,locallyuncensored.com
   - DOMAIN-SUFFIX,location.microsoft.com
+  - DOMAIN-SUFFIX,lykos.ai
   - DOMAIN-SUFFIX,makersuite.google.com
+  - DOMAIN-SUFFIX,mem0.ai
   - DOMAIN-SUFFIX,meta.ai
   - DOMAIN-SUFFIX,microsofttranslator.com
   - DOMAIN-SUFFIX,midjourney.com
@@ -346,6 +378,7 @@ payload:
   - DOMAIN-SUFFIX,muse.ai
   - DOMAIN-SUFFIX,mw1.google.com
   - DOMAIN-SUFFIX,myaccount.google.com
+  - DOMAIN-SUFFIX,n8n.io
   - DOMAIN-SUFFIX,nav-edge.smartscreen.microsoft.com
   - DOMAIN-SUFFIX,notebook.google
   - DOMAIN-SUFFIX,notebook.google.com
@@ -366,6 +399,9 @@ payload:
   - DOMAIN-SUFFIX,observeit.net
   - DOMAIN-SUFFIX,ocsp.pki.goog
   - DOMAIN-SUFFIX,odc.officeapps.live.com
+  - DOMAIN-SUFFIX,ollama.com
+  - DOMAIN-SUFFIX,ommer-lab.com
+  - DOMAIN-SUFFIX,omo.dev
   - DOMAIN-SUFFIX,onenote
   - DOMAIN-SUFFIX,opal.google
   - DOMAIN-SUFFIX,opal.google.com
@@ -379,7 +415,15 @@ payload:
   - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
   - DOMAIN-SUFFIX,openaimerge.com
   - DOMAIN-SUFFIX,openart.ai
+  - DOMAIN-SUFFIX,openclaw.ai
+  - DOMAIN-SUFFIX,openhands.dev
   - DOMAIN-SUFFIX,openidconnect.googleapis.com
+  - DOMAIN-SUFFIX,openmontage.video
+  - DOMAIN-SUFFIX,openvino.ai
+  - DOMAIN-SUFFIX,openwebui.com
+  - DOMAIN-SUFFIX,paddleocr.com
+  - DOMAIN-SUFFIX,pake.run
+  - DOMAIN-SUFFIX,paperclip.ing
   - DOMAIN-SUFFIX,paperswithcode.com
   - DOMAIN-SUFFIX,people-pa.clients6.google.com
   - DOMAIN-SUFFIX,perplexity.ai
@@ -391,11 +435,15 @@ payload:
   - DOMAIN-SUFFIX,playground.ai
   - DOMAIN-SUFFIX,poe.com
   - DOMAIN-SUFFIX,poecdn.net
+  - DOMAIN-SUFFIX,ponytail.dev
   - DOMAIN-SUFFIX,pplx-res.cloudinary.com
   - DOMAIN-SUFFIX,pplx.ai
   - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
   - DOMAIN-SUFFIX,prodregistryv2.org
   - DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
+  - DOMAIN-SUFFIX,promptingguide.ai
+  - DOMAIN-SUFFIX,prompts.chat
+  - DOMAIN-SUFFIX,pytorch.org
   - DOMAIN-SUFFIX,r.bing.com
   - DOMAIN-SUFFIX,r.msftstatic.com
   - DOMAIN-SUFFIX,r.staging-bing-int.com
@@ -405,10 +453,12 @@ payload:
   - DOMAIN-SUFFIX,raka.staging-bing-int.com
   - DOMAIN-SUFFIX,rcf.bing.com
   - DOMAIN-SUFFIX,rcf.staging-bing-int.com
+  - DOMAIN-SUFFIX,rea.tools
   - DOMAIN-SUFFIX,recaptcha.net
   - DOMAIN-SUFFIX,recraft.ai
   - DOMAIN-SUFFIX,replicate.com
   - DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
+  - DOMAIN-SUFFIX,rtk-ai.app
   - DOMAIN-SUFFIX,runpod.io
   - DOMAIN-SUFFIX,runway.ml
   - DOMAIN-SUFFIX,rwww.bing.com
@@ -421,7 +471,9 @@ payload:
   - DOMAIN-SUFFIX,servd-anthropic-website.b-cdn.net
   - DOMAIN-SUFFIX,services.bingapis.com
   - DOMAIN-SUFFIX,settings.crashlytics.com
+  - DOMAIN-SUFFIX,shadcn.com
   - DOMAIN-SUFFIX,sider.ai
+  - DOMAIN-SUFFIX,skills.sh
   - DOMAIN-SUFFIX,snrproxy.binginternal.com
   - DOMAIN-SUFFIX,snrproxyeast.binginternal.com
   - DOMAIN-SUFFIX,snrproxync.binginternal.com
@@ -445,7 +497,13 @@ payload:
   - DOMAIN-SUFFIX,swx.cdn.skype.com
   - DOMAIN-SUFFIX,sydney.bing.com
   - DOMAIN-SUFFIX,synthesia.io
+  - DOMAIN-SUFFIX,t.me
+  - DOMAIN-SUFFIX,t3.codes
+  - DOMAIN-SUFFIX,tasteskill.dev
+  - DOMAIN-SUFFIX,tauric.ai
   - DOMAIN-SUFFIX,tcr9i.chat.openai.com
+  - DOMAIN-SUFFIX,tensorflow.org
+  - DOMAIN-SUFFIX,theunwindai.com
   - DOMAIN-SUFFIX,together.ai
   - DOMAIN-SUFFIX,tome.app
   - DOMAIN-SUFFIX,toolbarqueries.google.com
@@ -454,12 +512,17 @@ payload:
   - DOMAIN-SUFFIX,tst.kaptcha.com
   - DOMAIN-SUFFIX,turn.livekit.cloud
   - DOMAIN-SUFFIX,udio.com
+  - DOMAIN-SUFFIX,unsloth.ai
   - DOMAIN-SUFFIX,usefathom.com
+  - DOMAIN-SUFFIX,usemagpie.ai
   - DOMAIN-SUFFIX,uservoice.com
+  - DOMAIN-SUFFIX,uupm.cc
   - DOMAIN-SUFFIX,v0.dev
   - DOMAIN-SUFFIX,variflight.com
   - DOMAIN-SUFFIX,vercel.com
   - DOMAIN-SUFFIX,virtualearth.net
+  - DOMAIN-SUFFIX,vllm.ai
+  - DOMAIN-SUFFIX,voicestudio.sh
   - DOMAIN-SUFFIX,waa-pa.clients6.google.com
   - DOMAIN-SUFFIX,watchanimeattheoffice.com
   - DOMAIN-SUFFIX,windows.net
@@ -472,6 +535,7 @@ payload:
   - DOMAIN-SUFFIX,www.bingapis.com
   - DOMAIN-SUFFIX,www.googleapis.com
   - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,xiaobaituai.com
   - DOMAIN-SUFFIX,xn--ngstr-lra8j.com
   - DOMAIN-SUFFIX,xpaycdn-int.azureedge.net
   - DOMAIN-SUFFIX,xpaycdn.azureedge.net
