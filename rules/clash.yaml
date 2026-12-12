@@ -1,11 +1,15 @@
 # AI网站代理规则 - Clash格式
-# 更新时间: 2026-12-11 09:55:38
-# 规则总数: 592
+# 更新时间: 2026-12-12 10:21:32
+# 规则总数: 599
 # 使用方法: 将以下规则添加到Clash配置文件的rules部分
 
 payload:
   - DOMAIN,ai.google.dev
+  - DOMAIN,aicode.clients.google.com
+  - DOMAIN,aicode.clients6.google.com
+  - DOMAIN,alkalicore-pa.clients.google.com
   - DOMAIN,alkalicore-pa.clients6.google.com
+  - DOMAIN,alkalimakersuite-pa.clients.google.com
   - DOMAIN,alkalimakersuite-pa.clients6.google.com
   - DOMAIN,alt1-mtalk.google.com
   - DOMAIN,alt2-mtalk.google.com
@@ -17,6 +21,7 @@ payload:
   - DOMAIN,alt8-mtalk.google.com
   - DOMAIN,antigravity-pa.googleapis.com
   - DOMAIN,antigravity.googleapis.com
+  - DOMAIN,antigravity.static.usercontent.goog
   - DOMAIN,api.msn.com
   - DOMAIN,api.statsig.com
   - DOMAIN,appsgenaiserver-pa.clients.google.com
@@ -67,6 +72,7 @@ payload:
   - DOMAIN,services.bingapis.com
   - DOMAIN,static.cloudflareinsights.com
   - DOMAIN,sydney.bing.com
+  - DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com
   - DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com
   - DOMAIN,www.bing.com
   - DOMAIN-SUFFIX,1e100.net
@@ -112,6 +118,7 @@ payload:
   - DOMAIN-SUFFIX,anthropic.team
   - DOMAIN-SUFFIX,antigravity-unleash.goog
   - DOMAIN-SUFFIX,antigravity.google
+  - DOMAIN-SUFFIX,antigravity.google.com
   - DOMAIN-SUFFIX,antspace.dev
   - DOMAIN-SUFFIX,api.github.com
   - DOMAIN-SUFFIX,api.githubcopilot.com
@@ -220,7 +227,7 @@ payload:
   - DOMAIN-SUFFIX,cursorapi.com
   - DOMAIN-SUFFIX,dall-e.com
   - DOMAIN-SUFFIX,datawhale.cc
-  - DOMAIN-SUFFIX,debug-20261211-095530.openai.com
+  - DOMAIN-SUFFIX,debug-20261212-102124.openai.com
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,deepseek.com
