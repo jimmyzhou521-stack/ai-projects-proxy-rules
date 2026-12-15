@@ -1,8 +1,8 @@
 {
   "name": "AI Projects Proxy Rules",
   "description": "Auto-generated AI proxy rules from multiple sources",
-  "updated": "2026-12-12 10:21:32",
-  "total_rules": 599,
+  "updated": "2026-12-15 14:51:50",
+  "total_rules": 600,
   "sources": [
     "ACL4SSR",
     "blackmatrix7",
@@ -235,7 +235,7 @@
       "cursorapi.com",
       "dall-e.com",
       "datawhale.cc",
-      "debug-20261212-102124.openai.com",
+      "debug-20261215-145139.openai.com",
       "deepmind.com",
       "deepmind.google",
       "deepseek.com",
@@ -287,6 +287,7 @@
       "flow.google.com",
       "flowiseai.com",
       "fp-us-tmobile.rcs.telephony.goog",
+      "g.ai",
       "g.co",
       "gamma.app",
       "gateway.ai.cloudflare.com",
