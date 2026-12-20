@@ -1,7 +1,7 @@
 {
   "name": "AI Projects Proxy Rules",
   "description": "Auto-generated AI proxy rules from multiple sources",
-  "updated": "2026-12-19 22:39:50",
+  "updated": "2026-12-20 22:58:29",
   "total_rules": 601,
   "sources": [
     "ACL4SSR",
@@ -235,7 +235,7 @@
       "cursorapi.com",
       "dall-e.com",
       "datawhale.cc",
-      "debug-20261219-223942.openai.com",
+      "debug-20261220-225820.openai.com",
       "deepmind.com",
       "deepmind.google",
       "deepseek.com",
