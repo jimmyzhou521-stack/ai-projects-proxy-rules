@@ -1,7 +1,7 @@
 {
   "name": "AI Projects Proxy Rules",
   "description": "Auto-generated AI proxy rules from multiple sources",
-  "updated": "2026-12-22 01:56:05",
+  "updated": "2026-12-23 00:04:40",
   "total_rules": 601,
   "sources": [
     "ACL4SSR",
@@ -235,7 +235,7 @@
       "cursorapi.com",
       "dall-e.com",
       "datawhale.cc",
-      "debug-20261222-015556.openai.com",
+      "debug-20261223-000434.openai.com",
       "deepmind.com",
       "deepmind.google",
       "deepseek.com",
@@ -520,7 +520,6 @@
       "tauric.ai",
       "tcr9i.chat.openai.com",
       "tensorflow.org",
-      "theunwindai.com",
       "together.ai",
       "tome.app",
       "toolbarqueries.google.com",
@@ -552,6 +551,7 @@
       "www.bingapis.com",
       "www.googleapis.com",
       "x.ai",
+      "x.com",
       "xiaobaituai.com",
       "xn--ngstr-lra8j.com",
       "xpaycdn-int.azureedge.net",
