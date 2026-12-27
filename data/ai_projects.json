@@ -1,7 +1,7 @@
 {
   "name": "AI Projects Proxy Rules",
   "description": "Auto-generated AI proxy rules from multiple sources",
-  "updated": "2026-12-26 23:14:54",
+  "updated": "2026-12-27 23:23:52",
   "total_rules": 605,
   "sources": [
     "ACL4SSR",
@@ -100,6 +100,7 @@
       "ab.chatgpt.com",
       "accounts.google.com",
       "addy.ie",
+      "agent-reach.ai",
       "agpt.co",
       "ai.com",
       "ai.dev",
@@ -242,7 +243,7 @@
       "cursorapi.com",
       "dall-e.com",
       "datawhale.cc",
-      "debug-20261226-231446.openai.com",
+      "debug-20261227-232347.openai.com",
       "deepmind.com",
       "deepmind.google",
       "deepseek.com",
@@ -465,7 +466,6 @@
       "production-openaicom-storage.azureedge.net",
       "promptingguide.ai",
       "prompts.chat",
-      "pytorch.org",
       "r.bing.com",
       "r.msftstatic.com",
       "r.staging-bing-int.com",
