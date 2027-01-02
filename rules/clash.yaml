@@ -1,5 +1,5 @@
 # AI网站代理规则 - Clash格式
-# 更新时间: 2027-01-01 01:02:46
+# 更新时间: 2027-01-02 01:00:11
 # 规则总数: 607
 # 使用方法: 将以下规则添加到Clash配置文件的rules部分
 
@@ -138,7 +138,6 @@ payload:
   - DOMAIN-SUFFIX,app-measurement.com
   - DOMAIN-SUFFIX,app-measurement.net
   - DOMAIN-SUFFIX,applicationinsights.azure.com
-  - DOMAIN-SUFFIX,archify.si
   - DOMAIN-SUFFIX,arxiv.org
   - DOMAIN-SUFFIX,assets.msn.com
   - DOMAIN-SUFFIX,astrbot.app
@@ -226,6 +225,7 @@ payload:
   - DOMAIN-SUFFIX,copy.ai
   - DOMAIN-SUFFIX,coze.com
   - DOMAIN-SUFFIX,craiyon.com
+  - DOMAIN-SUFFIX,crawl4ai.com
   - DOMAIN-SUFFIX,crixet.com
   - DOMAIN-SUFFIX,crl.pki.goog
   - DOMAIN-SUFFIX,ct.sendgrid.net
@@ -235,7 +235,7 @@ payload:
   - DOMAIN-SUFFIX,cursorapi.com
   - DOMAIN-SUFFIX,dall-e.com
   - DOMAIN-SUFFIX,datawhale.cc
-  - DOMAIN-SUFFIX,debug-20270101-010240.openai.com
+  - DOMAIN-SUFFIX,debug-20270102-010004.openai.com
   - DOMAIN-SUFFIX,deepmind.com
   - DOMAIN-SUFFIX,deepmind.google
   - DOMAIN-SUFFIX,deepseek.com

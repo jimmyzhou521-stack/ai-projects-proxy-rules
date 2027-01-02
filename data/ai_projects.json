@@ -1,7 +1,7 @@
 {
   "name": "AI Projects Proxy Rules",
   "description": "Auto-generated AI proxy rules from multiple sources",
-  "updated": "2027-01-01 01:02:46",
+  "updated": "2027-01-02 01:00:11",
   "total_rules": 607,
   "sources": [
     "ACL4SSR",
@@ -146,7 +146,6 @@
       "app-measurement.com",
       "app-measurement.net",
       "applicationinsights.azure.com",
-      "archify.si",
       "arxiv.org",
       "assets.msn.com",
       "astrbot.app",
@@ -234,6 +233,7 @@
       "copy.ai",
       "coze.com",
       "craiyon.com",
+      "crawl4ai.com",
       "crixet.com",
       "crl.pki.goog",
       "ct.sendgrid.net",
@@ -243,7 +243,7 @@
       "cursorapi.com",
       "dall-e.com",
       "datawhale.cc",
-      "debug-20270101-010240.openai.com",
+      "debug-20270102-010004.openai.com",
       "deepmind.com",
       "deepmind.google",
       "deepseek.com",
